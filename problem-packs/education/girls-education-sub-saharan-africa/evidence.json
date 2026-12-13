@@ -35,5 +35,90 @@
       "Context-dependence of effect sizes is documented at program level, not through meta-analysis."
     ],
     "confidence": "medium"
+  },
+  {
+    "id": "ghana-dhs-attendance",
+    "problem_id": "education/girls-education-sub-saharan-africa",
+    "claim": "The secondary net attendance ratio among girls aged 13-18 was 55.1% nationally in the Ghana 2022 DHS.",
+    "evidence_type": "primary-source",
+    "source": {
+      "title": "Ghana Demographic and Health Survey 2022",
+      "url": "https://dhsprogram.com/pubs/pdf/FR387/FR387.pdf"
+    },
+    "source_date": "2024-01-01",
+    "access_date": "2026-12-13",
+    "method": "Read table 2.12, secondary school total row and footnote 1; compare the female net and gross columns.",
+    "limitations": [
+      "Fieldwork spanned October 2022 to January 2023. Attendance is cross-sectional; the publication specifies January 2024 without a day."
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "ghana-mics-attendance",
+    "problem_id": "education/girls-education-sub-saharan-africa",
+    "claim": "Ghana MICS reports adjusted lower and upper secondary attendance separately by sex and survey region.",
+    "evidence_type": "primary-source",
+    "source": {
+      "title": "Ghana Multiple Indicator Cluster Survey 2017/18: Survey Findings Report",
+      "url": "https://mics.unicef.org/sites/mics/files/Ghana%202017-18%20MICS%20Survey%20Findings%20Report_English.pdf"
+    },
+    "source_date": "2018-01-01",
+    "access_date": "2026-12-13",
+    "method": "Compare LN.2.4 and LN.2.6 and read section 2.1 on the two-stage design, ten regions and sample weights.",
+    "limitations": [
+      "These are not district estimates or transitions of the same pupils. The suggested citation gives only 2018."
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "uis-last-grade-intake",
+    "problem_id": "education/girls-education-sub-saharan-africa",
+    "claim": "The UIS series measures new female entrants of any age to the last lower secondary grade relative to the female population of official entrance age for that grade.",
+    "evidence_type": "primary-source",
+    "source": {
+      "title": "Lower secondary completion rate, female (% of relevant age group)",
+      "url": "https://api.worldbank.org/v2/indicator/SE.SEC.CMPT.LO.FE.ZS?format=json"
+    },
+    "source_date": "2026-02-01",
+    "access_date": "2026-12-13",
+    "method": "Read sourceNote and sourceOrganization for the numerator, denominator and UIS release month.",
+    "limitations": [
+      "National intake proxy, not individual graduation or a regional retention rate. The release gives only February 2026."
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "south-africa-school-geolocation",
+    "problem_id": "education/girls-education-sub-saharan-africa",
+    "claim": "The Giga catalogue describes school location and education level for 25,539 schools in South Africa, using school data from 2025.",
+    "evidence_type": "dataset",
+    "source": {
+      "title": "South Africa: School Geolocation and Connectivity Status",
+      "url": "https://data.humdata.org/api/3/action/package_show?id=south-africa-school-geolocation-and-connectivity-status"
+    },
+    "source_date": "2026-08-06",
+    "access_date": "2026-12-13",
+    "method": "Check the dataset description, school-data vintage and EMIS source attribution on the publisher listing.",
+    "limitations": [
+      "Catalogue coverage is not a completeness audit. School locations do not identify pupil origins or actual routes."
+    ],
+    "confidence": "high"
+  },
+  {
+    "id": "ghana-mics-child-marriage",
+    "problem_id": "education/girls-education-sub-saharan-africa",
+    "claim": "The Ghana snapshot reports 19% of women aged 20-24 nationally were married or in union before age 18 and tabulates the indicator by region.",
+    "evidence_type": "primary-source",
+    "source": {
+      "title": "Ghana Multiple Indicator Cluster Survey 2017/18: Snapshots of key findings",
+      "url": "https://www.unicef.org/ghana/media/576/file/Ghana%20Multiple%20Cluster%20Indicator%20Survey.pdf"
+    },
+    "source_date": "2019-01-01",
+    "access_date": "2026-12-13",
+    "method": "Read the child marriage denominator and the national row in Regional Data on Child Marriage.",
+    "limitations": [
+      "Retrospective exposure is not evidence that marriage preceded or caused school exit. Updated version dated January 2019, day unspecified."
+    ],
+    "confidence": "high"
   }
 ]

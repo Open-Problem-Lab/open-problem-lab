@@ -94,7 +94,7 @@
     "evidence_type": "dataset",
     "source": {
       "title": "South Africa: School Geolocation and Connectivity Status",
-      "url": "https://data.humdata.org/en/dataset/south-africa-school-geolocation-and-connectivity-status"
+      "url": "https://data.humdata.org/api/3/action/package_show?id=south-africa-school-geolocation-and-connectivity-status"
     },
     "source_date": "2026-08-06",
     "access_date": "2026-12-13",

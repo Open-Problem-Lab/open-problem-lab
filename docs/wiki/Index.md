@@ -9,7 +9,7 @@
 | Total packs | 109 |
 | Packs with claims | 13 |
 | Packs with accepted claims | 0 |
-| Total evidence records | 359 |
+| Total evidence records | 364 |
 | Total tasks | 564 |
 | Scoped tasks (ready for work) | 101 |
 | High-risk tasks | 294 |
@@ -47,7 +47,7 @@
 | [disaster-resilience/volcanic-ash-aviation-global](../../problem-packs/disaster-resilience/volcanic-ash-aviation-global/problem.md) | Volcanic Ash Aviation Hazard Detection And Airspace Management Gaps | scoped | disaster-resilience | global | high | 4 ev; 5 tasks | ready |
 | [education/digital-divide-school-access-global](../../problem-packs/education/digital-divide-school-access-global/problem.md) | Digital Divide Measurement And School Internet Connectivity In Low-Income Countries | scoped | education | global | low | 4 ev; 5 tasks | ready |
 | [education/early-childhood-development-global](../../problem-packs/education/early-childhood-development-global/problem.md) | Early Childhood Development Measurement And Intervention Coverage Gaps In Low-Income Countries | scoped | education, public-health | global | medium | 4 ev; 5 tasks | ready |
-| [education/girls-education-sub-saharan-africa](../../problem-packs/education/girls-education-sub-saharan-africa/problem.md) | Girls Secondary Education Enrollment And Retention Barriers In Sub-Saharan Africa | scoped | education | sub-saharan-africa | medium | 2 ev; 5 tasks | needs evidence |
+| [education/girls-education-sub-saharan-africa](../../problem-packs/education/girls-education-sub-saharan-africa/problem.md) | Girls Secondary Education Enrollment And Retention Barriers In Sub-Saharan Africa | scoped | education | sub-saharan-africa | medium | 7 ev; 5 tasks | ready |
 | [education/learning-loss-post-pandemic](../../problem-packs/education/learning-loss-post-pandemic/problem.md) | Post-Pandemic Learning Loss Measurement And Recovery Tracking In Low-Income Countries | scoped | education | global | medium | 3 ev; 6 tasks | ready |
 | [education/school-feeding-coverage-global](../../problem-packs/education/school-feeding-coverage-global/problem.md) | School Feeding Program Coverage And Nutritional Impact Gaps In Low-Income Countries | scoped | education, food-security | global | medium | 4 ev; 5 tasks | ready |
 | [education/skills-training-youth-employment-global](../../problem-packs/education/skills-training-youth-employment-global/problem.md) | Youth Skills Training And Employment Outcome Gaps In Low-Income Countries | scoped | education | global | low | 4 ev; 5 tasks | ready |
@@ -147,7 +147,6 @@ These packs have scoped tasks but fewer than 3 evidence records. The source-inve
 | [air-quality/indoor-air-pollution-sub-saharan-africa](../../problem-packs/air-quality/indoor-air-pollution-sub-saharan-africa/problem.md) | 2 | 5 | 3 | medium |
 | [disaster-resilience/earthquake-vulnerability-nepal](../../problem-packs/disaster-resilience/earthquake-vulnerability-nepal/problem.md) | 2 | 5 | 3 | medium |
 | [disaster-resilience/tsunami-early-warning-indian-ocean](../../problem-packs/disaster-resilience/tsunami-early-warning-indian-ocean/problem.md) | 1 | 5 | 3 | high |
-| [education/girls-education-sub-saharan-africa](../../problem-packs/education/girls-education-sub-saharan-africa/problem.md) | 2 | 5 | 3 | medium |
 | [energy-access/mini-grid-rural-sub-saharan-africa](../../problem-packs/energy-access/mini-grid-rural-sub-saharan-africa/problem.md) | 2 | 5 | 3 | medium |
 | [energy-access/renewable-energy-grid-integration-global](../../problem-packs/energy-access/renewable-energy-grid-integration-global/problem.md) | 2 | 5 | 3 | medium |
 | [food-security/crop-yield-gap-sub-saharan-africa](../../problem-packs/food-security/crop-yield-gap-sub-saharan-africa/problem.md) | 2 | 5 | 2 | medium |
